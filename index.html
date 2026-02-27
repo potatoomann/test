@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Muhammed Sahil's premium cybersecurity portfolio showcasing ethical hacking, red team skills, projects, certifications, and experience." />
+  <meta name="keywords" content="Cyber Security, Ethical Hacker, Red Team, Penetration Testing, Threat Intelligence, Portfolio" />
+  <meta name="author" content="Muhammed Sahil" />
+  <meta property="og:title" content="Muhammed Sahil | Cyber Security Specialist" />
+  <meta property="og:description" content="Cyber Security Specialist | Ethical Hacker | Red Team Enthusiast" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourusername.github.io/portfolio/" />
+  <title>Muhammed Sahil | Cyber Security Specialist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <canvas id="matrixCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary">
+      <a href="#hero" class="logo">MUHAMMED SAHIL<span class="logo-dot">.</span></a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="mobileMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section-full">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-particles" aria-hidden="true"></div>
+      <div class="hero-lines" aria-hidden="true"></div>
+      <div class="container hero-content parallax" data-parallax="0.18">
+        <p class="eyebrow reveal">Cybersecurity Consultant</p>
+        <h1 class="hero-title glitch reveal" data-text="Muhammed Sahil">Muhammed Sahil</h1>
+        <p class="hero-subtitle reveal">
+          <span id="typedText" aria-live="polite"></span>
+        </p>
+        <div class="hero-ctas reveal">
+          <a href="#projects" class="btn btn-primary ripple">View Projects</a>
+          <a href="assets/resume.pdf" class="btn btn-secondary ripple" download>Download Resume</a>
+          <a href="https://www.linkedin.com/in/muhammedsahilcs" class="btn btn-secondary ripple" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-head reveal">
+        <p class="section-tag">About</p>
+        <h2>Precision, Discipline, and Offensive Mindset</h2>
+      </div>
+      <div class="about-grid">
+        <article class="about-bio glass reveal">
+          <p>
+            I am a cybersecurity professional focused on ethical hacking, red team operations, and measurable security outcomes. I partner with organizations to expose critical attack paths, strengthen defensive resilience, and improve incident readiness through practical, threat-informed strategies.
+          </p>
+        </article>
+        <div class="highlight-cards">
+          <article class="highlight-card glass reveal"><h3>Offensive Security</h3><p>Simulated adversary tactics, exploit chaining, and privilege escalation assessments.</p></article>
+          <article class="highlight-card glass reveal"><h3>Defensive Security</h3><p>Detection engineering, SIEM correlation tuning, and incident response workflows.</p></article>
+          <article class="highlight-card glass reveal"><h3>Threat Intelligence</h3><p>Actor profiling, IOC enrichment, and proactive threat hunting operations.</p></article>
+        </div>
+      </div>
+      <div class="progress-wrap reveal">
+        <div class="progress-item"><span>Penetration Testing</span><div class="progress-bar"><div data-progress="92"></div></div></div>
+        <div class="progress-item"><span>Incident Response</span><div class="progress-bar"><div data-progress="88"></div></div></div>
+        <div class="progress-item"><span>Threat Hunting</span><div class="progress-bar"><div data-progress="85"></div></div></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-tag">Skills</p>
+          <h2>Capability Matrix</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card glass reveal"><h3>Offensive Security</h3><ul><li>Penetration Testing</li><li>Web App Exploitation</li><li>Active Directory Attacks</li><li>Privilege Escalation</li></ul></article>
+          <article class="skill-card glass reveal"><h3>Defensive Security</h3><ul><li>SIEM Monitoring</li><li>Incident Response</li><li>Log Analysis</li><li>Threat Hunting</li></ul></article>
+          <article class="skill-card glass reveal"><h3>Tools</h3><ul><li>Burp Suite</li><li>Metasploit</li><li>Nmap</li><li>Wireshark</li><li>BloodHound</li><li>Kali Linux</li></ul></article>
+          <article class="skill-card glass reveal"><h3>Programming</h3><ul><li>Python</li><li>Bash</li><li>JavaScript</li><li>SQL</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-head reveal">
+        <p class="section-tag">Projects</p>
+        <h2>Security Engineering Portfolio</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card glass reveal">
+          <h3>Internal Red Team Simulation</h3>
+          <p>End-to-end enterprise attack simulation with initial access, AD abuse, and lateral movement mapping.</p>
+          <p class="stack">Tech: Kali Linux, BloodHound, PowerShell, Python</p>
+          <div class="project-actions"><a href="#" class="btn-mini">GitHub</a><a href="#" class="btn-mini">Live Demo</a></div>
+        </article>
+        <article class="project-card glass reveal">
+          <h3>Threat Intel Dashboard</h3>
+          <p>Automated IOC ingestion and enrichment workflow for SOC visibility and alert prioritization.</p>
+          <p class="stack">Tech: JavaScript, APIs, SIEM Integration</p>
+          <div class="project-actions"><a href="#" class="btn-mini">GitHub</a><a href="#" class="btn-mini">Live Demo</a></div>
+        </article>
+        <article class="project-card glass reveal">
+          <h3>Web App Pentest Toolkit</h3>
+          <p>Custom scripts and workflows to accelerate recon, vulnerability validation, and reporting quality.</p>
+          <p class="stack">Tech: Python, Burp Suite, OWASP Methodology</p>
+          <div class="project-actions"><a href="#" class="btn-mini">GitHub</a><a href="#" class="btn-mini">Live Demo</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-tag">Certifications</p>
+          <h2>Validated Expertise</h2>
+        </div>
+        <div class="cert-grid">
+          <article class="cert-card glass reveal tilt"><h3>Certified Ethical Hacker (CEH)</h3><p>EC-Council</p><p>2024</p><a href="#">Verify Credential</a></article>
+          <article class="cert-card glass reveal tilt"><h3>CompTIA Security+</h3><p>CompTIA</p><p>2023</p><a href="#">Verify Credential</a></article>
+          <article class="cert-card glass reveal tilt"><h3>eJPT</h3><p>INE Security</p><p>2025</p><a href="#">Verify Credential</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section container">
+      <div class="section-head reveal">
+        <p class="section-tag">Experience</p>
+        <h2>Professional Timeline</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="dot"></span>
+          <div class="timeline-content glass">
+            <h3>Cyber Security Analyst</h3>
+            <p class="meta">SecureOps Labs | Jan 2024 - Present</p>
+            <p>Led vulnerability assessments, tuned SIEM detections, and reduced response time through playbook automation.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="dot"></span>
+          <div class="timeline-content glass">
+            <h3>Red Team Intern</h3>
+            <p class="meta">AdversaryX | Jun 2023 - Dec 2023</p>
+            <p>Executed controlled phishing simulations, privilege escalation labs, and internal network attack-path documentation.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <span class="dot"></span>
+          <div class="timeline-content glass">
+            <h3>Security Research Contributor</h3>
+            <p class="meta">Independent | 2022 - 2023</p>
+            <p>Researched exploit techniques and published write-ups focused on practical mitigation for blue teams.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-tag">Contact</p>
+          <h2>Secure Channel</h2>
+        </div>
+        <div class="contact-card glass reveal">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required />
+              <small class="error" id="nameError"></small>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+              <small class="error" id="emailError"></small>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <small class="error" id="messageError"></small>
+            </div>
+            <button type="submit" class="btn btn-primary ripple">Send Message</button>
+          </form>
+          <div class="socials" aria-label="Social links">
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="https://www.linkedin.com/in/muhammedsahilcs" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-line" aria-hidden="true"></div>
+      <p>&copy; <span id="year"></span> Muhammed Sahil. All rights reserved.</p>
+      <a href="#top" class="back-top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
